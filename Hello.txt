@@ -1,1 +1,2 @@
 My first Akash git Command hello
+My git Ak sec
